@@ -1,0 +1,186 @@
+{
+  "student": {
+    "name": "Aarav Patil",
+    "id": "123456",
+    "grade": "10",
+    "school": "Lake Stevens HS",
+    "counselor": "Ms. Weller",
+    "email": "aarav@example.com"
+  },
+  "schedule": [
+    {
+      "period": 1,
+      "course": "AP World History",
+      "teacher": "Mrs. Perez",
+      "room": "B201",
+      "time": "7:30\u20138:20"
+    },
+    {
+      "period": 2,
+      "course": "Algebra II/Trig",
+      "teacher": "Mr. Chen",
+      "room": "C104",
+      "time": "8:25\u20139:15"
+    },
+    {
+      "period": 3,
+      "course": "AP Biology",
+      "teacher": "Ms. Weller",
+      "room": "Lab 2",
+      "time": "9:20\u201310:10"
+    },
+    {
+      "period": 4,
+      "course": "Lunch",
+      "teacher": "\u2014",
+      "room": "Commons",
+      "time": "10:10\u201310:40"
+    },
+    {
+      "period": 5,
+      "course": "Spanish II",
+      "teacher": "Se\u00f1or Perez",
+      "room": "A116",
+      "time": "10:45\u201311:35"
+    },
+    {
+      "period": 6,
+      "course": "AP Physics 1",
+      "teacher": "Dr. Singh",
+      "room": "D303",
+      "time": "11:40\u201312:30"
+    },
+    {
+      "period": 7,
+      "course": "Study Hall",
+      "teacher": "\u2014",
+      "room": "Library",
+      "time": "12:35\u20131:05"
+    }
+  ],
+  "schoolInfo": {
+    "name": "Lake Stevens High School",
+    "phone": "(555) 555-1234",
+    "address": "2908 113th Ave NE, Lake Stevens, WA"
+  },
+  "reportCard": [
+    {
+      "term": "S1",
+      "course": "AP World History",
+      "grade": "A-",
+      "credits": 0.5
+    },
+    {
+      "term": "S1",
+      "course": "Algebra II/Trig",
+      "grade": "A",
+      "credits": 0.5
+    },
+    {
+      "term": "S1",
+      "course": "AP Biology",
+      "grade": "B+",
+      "credits": 0.5
+    }
+  ],
+  "documents": [
+    {
+      "name": "Unofficial Transcript (PDF)",
+      "url": "#",
+      "type": "Transcript"
+    }
+  ],
+  "courseHistory": [
+    {
+      "year": "2024-25",
+      "course": "Geometry",
+      "term": "Y1",
+      "grade": "A",
+      "credits": 1.0
+    }
+  ],
+  "courseRequests": [
+    {
+      "course": "AP CS Principles",
+      "status": "Requested"
+    }
+  ],
+  "tests": [
+    {
+      "name": "PSAT/NMSQT",
+      "date": "10/2025",
+      "score": "1220"
+    }
+  ],
+  "mail": [
+    {
+      "subject": "Welcome to Q2",
+      "from": "Dr. Singh",
+      "date": "10/14/2025"
+    }
+  ],
+  "flexSchedule": [
+    {
+      "date": "10/17/2025",
+      "session": "A",
+      "activity": "Physics Lab Make-up"
+    }
+  ],
+  "calendar": [
+    {
+      "date": "10/20/2025",
+      "title": "AP Bio Quiz 3",
+      "type": "Assessment"
+    }
+  ],
+  "attendance": [
+    {
+      "date": "09/23/2025",
+      "status": "Excused",
+      "notes": "Medical"
+    }
+  ],
+  "gradebook": [
+    {
+      "course": "AP World History",
+      "teacher": "Mrs. Perez",
+      "percent": 94.1,
+      "letter": ""
+    },
+    {
+      "course": "Algebra II/Trig",
+      "teacher": "Mr. Chen",
+      "percent": 96.5,
+      "letter": ""
+    },
+    {
+      "course": "AP Biology",
+      "teacher": "Ms. Weller",
+      "percent": 88.9,
+      "letter": ""
+    },
+    {
+      "course": "AP Physics 1",
+      "teacher": "Dr. Singh",
+      "percent": 92.3,
+      "letter": ""
+    }
+  ],
+  "assignments": [
+    {
+      "date": "10/12/2025",
+      "course": "AP World History",
+      "title": "Unit 3 Reading Notes",
+      "pointsEarned": 20,
+      "pointsPossible": 20,
+      "status": "Turned in"
+    }
+  ],
+  "classNotes": [
+    {
+      "course": "Spanish II",
+      "note": "Prepositions of location + estar",
+      "date": "10/08/2025"
+    }
+  ]
+}
